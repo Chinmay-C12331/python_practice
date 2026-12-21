@@ -9,6 +9,7 @@ for i in range(len(num)):
         ls_even.append(num[i])
     else:
         ls_odd.append(num[i])
+# sort() changes the list in place and returns None, so keep the list variable as it is.
 ls_even.sort()
 ls_odd.sort()
 print(ls_even)
