@@ -2,6 +2,8 @@ a="ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 n=int(input())
 r=""
 for i in range(1,n+1):
+    # Slices stop at the end of the alphabet, so row 27 repeats row 26.
+    # The loop below would instead raise IndexError at a[26].
     r=" ".join(a[0:i])
     print(r)
 
